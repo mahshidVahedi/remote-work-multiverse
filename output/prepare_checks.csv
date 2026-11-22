@@ -1,0 +1,17 @@
+Check,2024,2025
+N employed (main sample),25280,20894
+N freelance-only (added in alternative sample),1278,1437
+Countries pooled into Other,91,94
+Country groups used as fixed effects,72,63
+"Early career (WorkExp < 5), main sample",6474,4023
+"Missing WorkExp, main sample",109,298
+"Missing Age, main sample",38,36
+"Missing OrgSize, main sample",287,15
+"Missing ICorPM, main sample",83,271
+"Missing DevType, main sample",31,0
+"Missing Country, main sample",0,0
+"Complete cases for control set (c), main sample",24764,20289
+"Arrangement: Hybrid, main sample",11082,8146
+"Arrangement: Remote, main sample",9578,6831
+"Arrangement: In-person, main sample",4620,3348
+"Arrangement: Your choice, main sample",,2569
