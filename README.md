@@ -24,14 +24,17 @@ The survey data are released by Stack Overflow under the Open Database License (
 
 ## Reproduce
 
-Python 3.13 with pandas (`pip install -r requirements.txt`). From the repository root:
+Python 3.13 (`pip install -r requirements.txt`). From the repository root:
 
 ```
 python scripts/verify_checksums.py
 python scripts/sample_flow.py
+python scripts/01_prepare.py
+python scripts/check_ologit.py
+python scripts/02_multiverse.py
 ```
 
-`verify_checksums.py` checks the raw files against `CHECKSUMS.sha256`. `sample_flow.py` prints the sample-flow table and the SESOI and writes them to `output/sample_flow.csv` and `output/sesoi.csv`.
+`01_prepare.py` applies the sample filters and recoding and writes `data/processed/analysis_<year>.csv` (not committed) and `output/prepare_checks.csv`. `02_multiverse.py` fits the 48 registered specifications and the RQ4 interaction models and writes `output/multiverse.csv` and `output/interaction.csv` (about 3 minutes). The ordinal logit is implemented in `scripts/ologit.py` with an analytic gradient; `check_ologit.py` compares it with statsmodels' OrderedModel.
 
 ## Files
 
@@ -41,6 +44,10 @@ python scripts/sample_flow.py
 | `codebook.md` | Coding of each variable in 2024 and 2025 and the mapping between the years |
 | `scripts/verify_checksums.py` | Checksum check |
 | `scripts/sample_flow.py` | Sample flow and SESOI |
+| `scripts/01_prepare.py` | Analysis files: filters and recoding |
+| `scripts/ologit.py` | Ordinal logit with country-clustered SEs |
+| `scripts/check_ologit.py` | Check of ologit.py against statsmodels |
+| `scripts/02_multiverse.py` | 48 specifications and RQ4 interaction models |
 | `output/` | Tables produced by the scripts |
 
 The analysis scripts for the 48 specifications will be added after the preregistration.
