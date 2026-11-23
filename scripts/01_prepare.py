@@ -73,10 +73,11 @@ def load(year):
     d = d.assign(sample=np.select([employed, freelance_only], ["employed", "freelance"], ""))
     d = d[d["sample"] != ""]
     d = d[d["Age"] != UNDER_18]
-    d = d[d["RemoteWork"].notna() & d["JobSat"].notna()].copy()
+    d = d[d["RemoteWork"].notna()].copy()   # JobSat filter is applied in main()
 
-    n_emp = int((d["sample"] == "employed").sum())
-    n_free = int((d["sample"] == "freelance").sum())
+    answered = d["JobSat"].notna()
+    n_emp = int((answered & (d["sample"] == "employed")).sum())
+    n_free = int((answered & (d["sample"] == "freelance")).sum())
     if (n_emp, n_free) != EXPECTED_N[year]:
         raise ValueError(f"{year}: got N = {n_emp}, {n_free}; preregistered {EXPECTED_N[year]}")
     return d
@@ -85,7 +86,7 @@ def load(year):
 def recode(d):
     out = pd.DataFrame({"ResponseId": d["ResponseId"], "sample": d["sample"]})
 
-    out["JobSat"] = d["JobSat"].astype(int)
+    out["JobSat"] = d["JobSat"].astype("Int64")  # missing only in the non-response file
 
     unknown = set(d["RemoteWork"].unique()) - set(REMOTE_MAP)
     if unknown:
@@ -101,9 +102,9 @@ def recode(d):
     out["ICorPM"] = d["ICorPM"]
     out["DevType"] = d["DevType"]
 
-    # Country: pool small countries, counted in the main (employed) sample only,
-    # so the same country groups are used in both sample options.
-    counts = d.loc[d["sample"] == "employed", "Country"].value_counts()
+    # Country: pool small countries, counted in the main (employed) analytic
+    # sample only, so the same country groups are used in both sample options.
+    counts = d.loc[(d["sample"] == "employed") & d["JobSat"].notna(), "Country"].value_counts()
     keep = set(counts[counts >= MIN_COUNTRY].index)
     out["Country"] = d["Country"].where(d["Country"].isin(keep), "Other")
     return out, len(counts) - len(keep)
@@ -132,8 +133,10 @@ def main():
     OUT.mkdir(exist_ok=True)
     table = []
     for year in YEARS:
-        df, pooled = recode(load(year))
+        allrows, pooled = recode(load(year))
+        df = allrows[allrows["JobSat"].notna()]
         df.to_csv(PROC / f"analysis_{year}.csv", index=False)
+        allrows[allrows["sample"] == "employed"].to_csv(PROC / f"nonresponse_{year}.csv", index=False)
         table.append(checks(year, df, pooled))
     tab = pd.concat(table, axis=1).astype("Int64")
     tab.index.name = "Check"
