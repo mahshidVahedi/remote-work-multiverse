@@ -1,0 +1,46 @@
+year,variable,level,statistic,answered,did not answer
+2024,arrangement,Hybrid,share,0.4384,0.4374
+2024,arrangement,In-person,share,0.1828,0.2217
+2024,arrangement,Remote,share,0.3789,0.3409
+2024,Age,18-24 years old,share,0.1502,0.192
+2024,Age,25-34 years old,share,0.4516,0.4292
+2024,Age,35-44 years old,share,0.2711,0.2419
+2024,Age,45-54 years old,share,0.09314,0.09494
+2024,Age,55-64 years old,share,0.03035,0.03686
+2024,Age,65 years or older,share,0.003526,0.005098
+2024,OrgSize,"1,000 to 4,999 employees",share,0.1197,0.12
+2024,OrgSize,"10,000 or more employees",share,0.1245,0.1235
+2024,OrgSize,100 to 499 employees,share,0.2061,0.1885
+2024,OrgSize,20 to 99 employees,share,0.2265,0.2234
+2024,OrgSize,"5,000 to 9,999 employees",share,0.04313,0.03809
+2024,OrgSize,500 to 999 employees,share,0.07366,0.06841
+2024,OrgSize,I don't know,share,0.01528,0.03179
+2024,OrgSize,Just me,share,0.007082,0.01597
+2024,OrgSize,Less than 20 employees,share,0.1841,0.1903
+2024,ICorPM,Individual contributor,share,0.8829,0.9003
+2024,ICorPM,People manager,share,0.1171,0.09966
+2024,WorkExp,,median,9,7
+2024,N,,count,2.528e+04,1.71e+04
+2025,arrangement,Hybrid,share,0.3899,0.3901
+2025,arrangement,In-person,share,0.1602,0.1979
+2025,arrangement,Remote,share,0.3269,0.308
+2025,arrangement,Your choice,share,0.123,0.104
+2025,Age,18-24 years old,share,0.1041,0.1497
+2025,Age,25-34 years old,share,0.3861,0.4255
+2025,Age,35-44 years old,share,0.3172,0.283
+2025,Age,45-54 years old,share,0.1377,0.1065
+2025,Age,55-64 years old,share,0.0477,0.03087
+2025,Age,65 years or older,share,0.007096,0.004438
+2025,OrgSize,"1,000 to 4,999 employees",share,0.1262,0.1234
+2025,OrgSize,"10,000 or more employees",share,0.1523,0.1542
+2025,OrgSize,100 to 499 employees,share,0.1961,0.1958
+2025,OrgSize,20 to 99 employees,share,0.2186,0.2129
+2025,OrgSize,"5,000 to 9,999 employees",share,0.04742,0.04435
+2025,OrgSize,500 to 999 employees,share,0.07658,0.06613
+2025,OrgSize,I don't know,share,0.01748,0.0248
+2025,OrgSize,Just me,share,0.005221,0.00746
+2025,OrgSize,Less than 20 employees,share,0.1602,0.171
+2025,ICorPM,Individual contributor,share,0.8651,0.8646
+2025,ICorPM,People manager,share,0.1349,0.1354
+2025,WorkExp,,median,10,9
+2025,N,,count,2.089e+04,4971

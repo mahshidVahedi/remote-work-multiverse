@@ -1,0 +1,13 @@
+year,row,contrast,estimate,lo,hi,p,p_holm,cohens_d,n
+2024,Unadjusted (Welch),remote - in-person,0.4028,0.327,0.4785,2.721e-25,,0.1911,14198
+2024,Unadjusted (Welch),hybrid - in-person,0.2925,0.2189,0.3661,7.553e-15,,0.142,15702
+2024,"Main spec, OLS (points)",remote - in-person,0.2894,0.1502,0.4287,4.637e-05,4.637e-05,,24764
+2024,"Main spec, OLS (points)",hybrid - in-person,0.2463,0.1535,0.339,1.966e-07,3.932e-07,,24764
+2024,"Main spec, ordinal logit (OR)",remote - in-person,1.277,1.133,1.439,5.942e-05,5.942e-05,,24764
+2024,"Main spec, ordinal logit (OR)",hybrid - in-person,1.194,1.103,1.292,1.062e-05,2.124e-05,,24764
+2025,Unadjusted (Welch),remote - in-person,0.3396,0.2563,0.4229,1.511e-15,,0.1707,10179
+2025,Unadjusted (Welch),hybrid - in-person,0.2156,0.1382,0.2929,4.927e-08,,0.1137,14063
+2025,"Main spec, OLS (points)",remote - in-person,0.2705,0.07745,0.4635,0.006025,0.006025,,20289
+2025,"Main spec, OLS (points)",hybrid - in-person,0.194,0.07577,0.3123,0.001301,0.002602,,20289
+2025,"Main spec, ordinal logit (OR)",remote - in-person,1.304,1.092,1.558,0.003426,0.006851,,20289
+2025,"Main spec, ordinal logit (OR)",hybrid - in-person,1.171,1.046,1.31,0.005971,0.006851,,20289
