@@ -1,5 +1,6 @@
 """Step 3: result tables from the multiverse output.
 
+
 Writes to output/
     table2_main.csv        RQ1: unadjusted baseline + main specification (OLS, ordinal logit)
     summary_multiverse.csv RQ2: median gap, IQR, SESOI shares, sign and significance shares
@@ -147,7 +148,7 @@ def main():
               "rq3_choices": rq3(mv), "nonresponse": nonresponse()}
     tables["rq4_career"], tables["rq4_share"] = rq4(it)
     for name, tab in tables.items():
-        tab.to_csv(OUT / f"{name}.csv", index=False, float_format="%.4g")
+        tab.to_csv(OUT / f"{name}.csv", index=False, float_format="%.6g")
         print(f"\n== {name}\n{tab.round(3).to_string(index=False)}")
 
 

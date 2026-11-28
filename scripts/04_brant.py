@@ -127,7 +127,7 @@ def main():
         if len(rows) == 0:
             continue
         tab = pd.concat(rows) if isinstance(rows[0], pd.DataFrame) else pd.DataFrame(rows)
-        tab.to_csv(OUT / f"{name}.csv", index=False, float_format="%.4g")
+        tab.to_csv(OUT / f"{name}.csv", index=False, float_format="%.6g")
         print(f"\n== {name}\n{tab.round(4).to_string(index=False)}")
 
 

@@ -1,15 +1,15 @@
 year,contrast,term,estimate,lo,hi,p,n
-2024,remote - in-person,"gap, WorkExp >= 5",0.2287,0.08915,0.3683,0.001319,
-2024,remote - in-person,"gap, WorkExp < 5",0.3458,0.1918,0.4999,1.086e-05,
-2024,remote - in-person,interaction,0.1171,-0.02478,0.259,0.1057,
-2024,hybrid - in-person,"gap, WorkExp >= 5",0.159,0.06956,0.2484,0.0004933,
-2024,hybrid - in-person,"gap, WorkExp < 5",0.3958,0.2615,0.5301,7.676e-09,
-2024,hybrid - in-person,interaction,0.2368,0.09705,0.3765,0.0008955,
-2024,both,joint interaction test (2 df),,,,0.002817,2.476e+04
-2025,remote - in-person,"gap, WorkExp >= 5",0.2025,-0.02894,0.4339,0.08637,
-2025,remote - in-person,"gap, WorkExp < 5",0.3466,0.2104,0.4827,6.107e-07,
-2025,remote - in-person,interaction,0.1441,-0.09661,0.3848,0.2407,
-2025,hybrid - in-person,"gap, WorkExp >= 5",0.1107,-0.03281,0.2543,0.1305,
-2025,hybrid - in-person,"gap, WorkExp < 5",0.3667,0.2344,0.4989,5.503e-08,
-2025,hybrid - in-person,interaction,0.2559,0.08625,0.4256,0.003113,
-2025,both,joint interaction test (2 df),,,,0.00679,2.029e+04
+2024,remote - in-person,"gap, WorkExp >= 5",0.228727,0.0891461,0.368307,0.00131909,
+2024,remote - in-person,"gap, WorkExp < 5",0.345841,0.191762,0.49992,1.08566e-05,
+2024,remote - in-person,interaction,0.117114,-0.0247782,0.259007,0.10572,
+2024,hybrid - in-person,"gap, WorkExp >= 5",0.159002,0.069561,0.248444,0.000493348,
+2024,hybrid - in-person,"gap, WorkExp < 5",0.395761,0.261452,0.53007,7.67637e-09,
+2024,hybrid - in-person,interaction,0.236758,0.097046,0.376471,0.00089554,
+2024,both,joint interaction test (2 df),,,,0.00281719,24764
+2025,remote - in-person,"gap, WorkExp >= 5",0.202471,-0.0289401,0.433881,0.0863667,
+2025,remote - in-person,"gap, WorkExp < 5",0.34656,0.210376,0.482744,6.10707e-07,
+2025,remote - in-person,interaction,0.14409,-0.0966066,0.384786,0.240664,
+2025,hybrid - in-person,"gap, WorkExp >= 5",0.110748,-0.0328146,0.254311,0.130535,
+2025,hybrid - in-person,"gap, WorkExp < 5",0.366676,0.234425,0.498926,5.50279e-08,
+2025,hybrid - in-person,interaction,0.255928,0.0862539,0.425601,0.00311284,
+2025,both,joint interaction test (2 df),,,,0.0067902,20289
